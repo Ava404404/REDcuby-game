@@ -1,0 +1,163 @@
+
+
+.background{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    height: 120vh;
+    width: 97vw;
+    
+    background: url(redcuby-background.png)no-repeat center center;
+    background-size: 100% 100%;
+    -moz-background-size: cover;
+    -moz-background-size: cover;
+
+}
+#REDcuby{
+    height: 110px;
+    width: 110px;
+    position: absolute;
+    bottom: 1vh;
+    left: 30vw;
+    z-index: 10;
+
+
+}
+
+.message{
+    position: absolute;
+    z-index: 10;
+    color: rgb(3, 75, 75);
+    top: 30%;
+    left: 50%;
+    font-size: 4em;
+    transform:translate(-50%, -50%) ;
+    text-align: center;
+
+}
+
+.house{
+    height: 600px;
+    width: 600px;
+    position: absolute;
+    bottom: 1vh;
+    right: 70vw;
+    z-index: 1;
+
+
+}
+
+.greenmonster{
+    height: 110px;
+    width: 110px;
+    position: absolute;
+    bottom: 1vh;
+    left: 60vw;
+    z-index: 100;
+
+}
+
+#startButton{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 100px 100px;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: rgb(241, 128, 232) ;
+    color: black;
+    border: none;
+    box-shadow: none;
+    border-radius: 100px;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+#startButton:hover{
+    background-color: rgb(61, 6, 58);
+
+
+}
+
+.score {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    font-size: 2em;
+    color: white;
+    z-index: 9999;
+}
+
+.score_title {
+    margin-right: 10px;
+}
+
+.lives {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2.5em;
+    color: red;
+    z-index: 9999;
+    text-shadow: 1px 1px 2px black;
+}
+
+.screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.85);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+#gameScreen {
+    display: none; 
+}
+
+#gameOverScreen {
+    display: none;
+    background-image: url("gameoverscreen.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.gameTitle {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 5px black;
+    letter-spacing: 2px;
+}
+
+
+#menuScreen {
+    background-image: url("menuscreen.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+    
+    
+    
+
